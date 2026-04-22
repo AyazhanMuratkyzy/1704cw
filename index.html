@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<header id="header">
+    <h2>Flashcard</h2>
+    <div class="btns">
+        <button id="ylwbtn">Study Mode</button>
+        <button id="whtbtn">All Cards</button>
+    </div>
+</header>
+
+<body>
+    <div id="rows">
+        <div id="container">
+            <div class="top" id="tops">
+                <div class="left" id="left">
+                    <button class="tpbtm" id="tpbtms">All Categories</button>
+                    <p>Hide Mastered</p>
+                </div>
+                <div class="right">
+                    <button class="tpbtm">Shuffle</button>
+                </div>
+            </div>
+
+            <div class="box" id="box">
+                <button id="bxbtn">Web Development</button>
+                <h1>What does HTML stand for?</h1>
+                <p>Click to reveal answer</p>
+            </div>
+            <div class="rowline">
+                <button id="rlylw">I know This</button>
+                <button id="rlwht">Reset Progress</button>
+            </div>
+            <div class="top">
+                <button class="tpbtm">Previous</button>
+                <p>Card 1 of 40</p>
+                <button class="tpbtm">Next</button>
+            </div>
+        </div>
+
+        <div id="container2">
+            <h3>Study Statistics</h3>
+            <div id=boxxes>
+                <div class="boxx">
+                    <p>Total Cards</p>
+                    <h2>40</h2>
+                </div>
+                <div class="boxx">
+                    <p>Mastered</p>
+                    <h2>11</h2>
+                </div>
+                <div class="boxx">
+                    <p>In Progress</p>
+                    <h2>21</h2>
+                </div>
+                <div class="boxx">
+                    <p>Not Started</p>
+                    <h2>8</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+</body>
+<script>
+    document.getElementById("rows").style.display = "flex"
+    document.getElementById("rows").style.gap = "30px"
+
+
+
+
+
+    document.getElementById("header").style.display = "flex"
+    document.getElementById("header").style.justifyContent = "space-between"
+
+    document.getElementById("ylwbtn").style.width = "100px"
+    document.getElementById("ylwbtn").style.height = "40px"
+    document.getElementById("ylwbtn").style.borderRadius = "50px"
+    document.getElementById("ylwbtn").style.backgroundColor = "yellow"
+
+    document.getElementById("whtbtn").style.width = "100px"
+    document.getElementById("whtbtn").style.height = "40px"
+    document.getElementById("whtbtn").style.borderRadius = "50px"
+    document.getElementById("whtbtn").style.backgroundColor = "white"
+
+    document.getElementById("container").style.width = "900px"
+    document.getElementById("container").style.height = "700px"
+    document.getElementById("container").style.borderRadius = "10px"
+    document.getElementById("container").style.border = "1px solid black"
+
+    document.getElementById("left").style.display = "flex"
+    document.getElementById("left").style.gap = "10px"
+
+
+
+    let tops = document.querySelectorAll(".top");
+
+    tops.forEach(top => {
+        top.style.display = "flex"
+        top.style.justifyContent = "space-between"
+        top.style.margin = "20px"
+    });
+
+    let tpbtms = document.querySelectorAll(".tpbtm");
+
+    tpbtms.forEach(tpbtm => {
+        tpbtm.style.width = "130px"
+        tpbtm.style.height = "40px"
+        tpbtm.style.borderRadius = "50px"
+        tpbtm.style.backgroundColor = "white"
+    });
+
+    document.getElementById("box").style.width = "850px"
+    document.getElementById("box").style.height = "500px"
+    document.getElementById("box").style.borderRadius = "10px"
+    document.getElementById("box").style.border = "1px solid black"
+    document.getElementById("box").style.backgroundColor = "pink"
+
+
+
+    document.getElementById("rlylw").style.width = "150px"
+    document.getElementById("rlylw").style.height = "40px"
+    document.getElementById("rlylw").style.borderRadius = "50px"
+    document.getElementById("rlylw").style.backgroundColor = "yellow"
+
+    document.getElementById("rlwht").style.width = "150px"
+    document.getElementById("rlwht").style.height = "40px"
+    document.getElementById("rlwht").style.borderRadius = "50px"
+    document.getElementById("rlwht").style.backgroundColor = "white"
+
+    document.getElementById("bxbtn").style.width = "130px"
+    document.getElementById("bxbtn").style.height = "30px"
+    document.getElementById("bxbtn").style.borderRadius = "50px"
+    document.getElementById("bxbtn").style.backgroundColor = "white"
+
+
+
+    document.getElementById("container2").style.width = "400px"
+    document.getElementById("container2").style.height = "700px"
+    document.getElementById("container2").style.borderRadius = "10px"
+    document.getElementById("container2").style.border = "1px solid black"
+
+
+    let boxxes = document.querySelectorAll(".boxx");
+
+    boxxes.forEach(boxx => {
+        boxx.style.width = "350px"
+        boxx.style.height = "150px"
+        boxx.style.borderRadius = "10px"
+        boxx.style.border = "1px solid black"
+    });
+
+    document.getElementById("boxxes").style.display = "flex"
+    document.getElementById("boxxes").style.flexDirection = "column"
+    document.getElementById("boxxes").style.gap = "10px"
+
+
+</script>
+
+</html>
